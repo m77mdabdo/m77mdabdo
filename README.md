@@ -77,6 +77,16 @@ I build bilingual (Arabic / English, RTL-first) web platforms for Saudi business
       <p><a href="https://investment.dareljamila.com"><b>🌐 Live site</b></a> &nbsp;·&nbsp; <a href="https://github.com/m77mdabdo/Saudi-Investment-Check"><b>📂 Source</b></a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://hotels.mohamedabdoo.com"><img src="https://raw.githubusercontent.com/m77mdabdo/hotel-booking/main/docs/screenshots/v23-ar-home.jpg" width="100%" alt="Nuzul screenshot"></a>
+      <h3>🏨 Nuzul</h3>
+      <p>Multi-hotel booking platform in native PHP with no framework: hotel map with a 1–7 star filter, a booking engine that cannot double-book, PayPal, VAT invoices and a back office per hotel. Live demo with one-click roles.</p>
+      <p><img src="https://img.shields.io/badge/PHP_8-777BB4?style=flat-square&logo=php&logoColor=white" alt=""> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt=""> <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" alt=""> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt=""></p>
+      <p><a href="https://hotels.mohamedabdoo.com"><b>🌐 Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/m77mdabdo/hotel-booking"><b>📂 Source</b></a></p>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
 </table>
 
 ## 🛠️ Tech stack
